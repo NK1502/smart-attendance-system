@@ -1,0 +1,10 @@
+setuptools<81
+cmake
+dlib
+face-recognition
+face-recognition-models
+opencv-python
+pandas
+numpy
+imutils
+pillow

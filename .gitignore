@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+encodings/*.pkl
+attendance_logs/*.csv
+
+# Keep real student face images private unless you intentionally add demo data.
+known_faces/*
+!known_faces/.gitkeep
